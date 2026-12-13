@@ -107,7 +107,7 @@
 
 		<div class="w-full p-4 border-t border-zinc-900">
 			<div class="flex flex-col gap-1 mb-4">
-				<a href="#" target="_blank" class="w-full px-4 py-2 hover:bg-stone-900 rounded-full flex items-center">
+				<a href="https://cavira.app/discord" target="_blank" class="w-full px-4 py-2 hover:bg-stone-900 rounded-full flex items-center">
 					{@html icons.get("discord", "size-6")}
 					<span class="ml-2">Discord</span>
 					{@html icons.get("arrowTop", "size-5 rotate-45 ml-auto")}
