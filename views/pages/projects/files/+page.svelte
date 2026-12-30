@@ -120,18 +120,18 @@
 		{
 			id: "pacman",
 			label: "Pacman",
-			command: "sudo pacman -U https://github.com/CaviraOSS/Files/releases/download/latest/files-x86_64-linux.zst",
+			command: "sudo pacman -U https://github.com/CaviraOSS/Files/releases/latest/download/files-x86_64.zst",
 			note: "Recommended for Arch Linux and derivatives.",
-			actionLabel: "Get .pkg.tar.zst",
-			href: LATEST_RELEASE,
+			actionLabel: "Download .zst",
+			href: `${LATEST_RELEASE}/download/files-x86_64.zst`,
 		},
 		{
 			id: "appimage",
 			label: "AppImage",
-			command: "https://github.com/CaviraOSS/Files/releases",
-			note: "Portable Linux build with no installation required. Download the AppImage from the latest release.",
+			command: "chmod +x files-x86_64.appimage && ./files-x86_64.appimage",
+			note: "Portable Linux build with no installation required.",
 			actionLabel: "Download AppImage",
-			href: LATEST_RELEASE,
+			href: `${LATEST_RELEASE}/download/files-x86_64.appimage`,
 		},
 		{
 			id: "windows",
@@ -139,7 +139,7 @@
 			command: null,
 			note: "Download the Windows NSIS (.exe) installer directly from the latest GitHub release.",
 			actionLabel: "Download for Windows",
-			href: LATEST_RELEASE,
+			href: `${LATEST_RELEASE}/download/files-x86_64.exe`,
 		},
 	];
 
