@@ -62,7 +62,7 @@
                                 boxesl.forEach((j, ij) => {
                                     setTimeout(() => {
                                         j.classList.add("h-0");
-                                        j.classList.remove("bg-black");
+                                        j.classList.remove("bg-[#060606]");
                                     }, ij * 80);
                                 });
 
@@ -75,7 +75,7 @@
                                             i.classList.add("opacity-0");
                                         });
 
-                                        logo.classList.add("rotate-90", "bg-black");
+                                        logo.classList.add("rotate-90", "bg-[#060606]");
                                         logo.classList.remove("-translate-x-64");
 
                                         texts.forEach((i) => {
@@ -88,7 +88,7 @@
                                         
                                         Array.from(boxes.children).forEach((i) => {
                                             i.classList.remove("duration-700", "transition-all", "h-0");
-                                            i.classList.add("bg-black");
+                                            i.classList.add("bg-[#060606]");
                                         });
 
                                         box.classList.remove("duration-500", "transition-all", "opacity-0");

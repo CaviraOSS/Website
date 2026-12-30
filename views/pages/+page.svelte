@@ -55,6 +55,13 @@
 	const projects = [
 		{
 			year: 2026,
+			name: "Files",
+			division: "OSS",
+			type: "Productivity",
+			link: "/projects/files",
+		},
+		{
+			year: 2026,
 			name: "Akashic",
 			division: "OSS",
 			type: "AI, OSINT, OPSEC",
