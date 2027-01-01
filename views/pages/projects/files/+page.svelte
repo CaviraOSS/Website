@@ -112,7 +112,7 @@
 		{
 			id: "script",
 			label: "Installer",
-			command: "curl -fsSL https://raw.githubusercontent.com/CaviraOSS/Files/refs/heads/main/scripts/install.sh | sh",
+			command: "curl -fsSL https://cavira.app/files.sh | bash",
 			note: "Recommended for Linux.",
 			actionLabel: "View releases",
 			href: LATEST_RELEASE,
@@ -120,7 +120,7 @@
 		{
 			id: "pacman",
 			label: "Pacman",
-			command: "sudo pacman -U https://github.com/CaviraOSS/Files/releases/latest/download/files-x86_64.zst",
+			command: "curl -fSL -o /tmp/files-x86_64.zst https://github.com/CaviraOSS/Files/releases/latest/download/files-x86_64.zst && sudo pacman -U /tmp/files-x86_64.zst",
 			note: "Recommended for Arch Linux and derivatives.",
 			actionLabel: "Download .zst",
 			href: `${LATEST_RELEASE}/download/files-x86_64.zst`,
